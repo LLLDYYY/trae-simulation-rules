@@ -5,13 +5,13 @@ description: 当任务涉及探索本机仿真软件、检查安装路径、确�
 
 # 环境勘察与依赖管理规则
 
-## 已知软件清单
-本项目已知的仿真相关软件安装路径如下。该清单可扩展，且**必须逐一实际验证**，不得因路径存在就假设可直接调用：
+## 常见软件清单
+常见仿真软件及其典型安装路径形式如下（示例，实际路径以本机安装为准）。该清单可扩展，且**必须逐一实际验证**，不得因路径存在就假设可直接调用：
 
-- Lumerical：`D:\Program Files\Lumerical\v241\bin`
-- Ansys HFSS / AnsysEM：`D:\Program Files\AnsysEM\v241\Win64`
-- COMSOL：`D:\COMSOL63\Multiphysics\bin\win64`
-- MATLAB：`D:\Program Files\MATLAB\R2024b\bin`
+- Lumerical：`<Lumerical 安装目录>\bin`
+- Ansys HFSS / AnsysEM：`<AnsysEM 安装目录>\Win64`
+- COMSOL：`<COMSOL 安装目录>\Multiphysics\bin\win64`
+- MATLAB：`<MATLAB 安装目录>\bin`
 
 如任务需要其他软件（如 MEEP、Tidy3D、CST、OpenFOAM、Abaqus 等），先在环境中查找，未找到再考虑安装或询问用户。
 
