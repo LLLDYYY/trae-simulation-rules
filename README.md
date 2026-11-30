@@ -16,8 +16,6 @@
 
 ## 安装（Windows）
 
-> 仓库为私有仓库，clone 前需登录有权限的 GitHub 账号。
-
 ```powershell
 git clone https://github.com/LLLDYYY/trae-simulation-rules.git
 cd trae-simulation-rules
